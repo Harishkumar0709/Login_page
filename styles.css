@@ -48,7 +48,8 @@ body {
   background: transparent;
   border: none;
   outline: none;
-  border: 2px solid rgba(255, 255, 255, 0.2);
+  border: 2px solid #fff;
+  color: #fff;
   border-radius: 40px;
   font-size: 16px;
   padding: 10px 45px 10px 10px;
@@ -121,3 +122,4 @@ body {
 .register-link p a:hover {
   text-decoration: underline white;
 }
+
